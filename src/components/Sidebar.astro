@@ -12,7 +12,7 @@ const { selectedItem } = Astro.props;
   class="sidebar w-nav"
 >
   <div class="nav-content">
-    <a href="/me/" class="w-nav-brand" aria-label="home">
+    <a href="/" class="w-nav-brand" aria-label="home">
       <div class="niv-data">
         <img
           src="/assets/favicon.png"
@@ -29,7 +29,7 @@ const { selectedItem } = Astro.props;
 
     <nav role="navigation" class="w-nav-menu">
       <a
-        href="/me"
+        href="/"
         class={`nav-link-container w-inline-block ${
           selectedItem === 'home' ? 'w--current' : ''
         }`}
@@ -43,7 +43,7 @@ const { selectedItem } = Astro.props;
         <div>Home</div>
       </a>
       <a
-        href="/me/work-experience"
+        href="/work-experience"
         class={`nav-link-container w-inline-block ${
           selectedItem === 'work-experience' ? 'w--current' : ''
         }`}
@@ -60,7 +60,7 @@ const { selectedItem } = Astro.props;
         <div>Work experience</div>
       </a>
       <a
-        href="/me/personal-projects"
+        href="/personal-projects"
         class={`nav-link-container w-inline-block ${
           selectedItem === 'personal-projects' ? 'w--current' : ''
         }`}
@@ -75,7 +75,7 @@ const { selectedItem } = Astro.props;
       </a>
 
       <a
-        href="/me/blog"
+        href="/blog"
         class={`nav-link-container w-inline-block ${
           selectedItem === 'blog' ? 'w--current' : ''
         }`}
